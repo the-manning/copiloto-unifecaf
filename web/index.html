@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copiloto do aluno | UniFECAF</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><span aria-hidden="true">U</span><div>Copiloto do aluno<small>Projeto acadêmico · UniFECAF</small></div></div>
+<label for="mode">Modo de resposta <select id="mode"><option value="demo">Demonstração</option><option value="ai">IA local</option></select></label></header>
+<main>
+<aside><div class="kicker">APOIO AO ALUNO</div><h1>O que impede você de assistir à aula?</h1><p>Conte em que etapa você travou. O copiloto ajuda a identificar o próximo passo.</p>
+<div class="topics"><button type="button">A aula de hoje sumiu da plataforma</button><button type="button">Não consigo entrar na minha conta</button><button type="button">O vídeo da aula não carrega</button></div>
+<details><summary>Ver base demonstrativa</summary><div id="knowledge"></div></details></aside>
+<section class="chat" aria-labelledby="chat-title">
+<div class="chat-head"><div><h2 id="chat-title">Atendimento</h2><p id="mode-note"></p></div><button type="button" id="reset">Limpar conversa</button></div>
+<div id="messages" role="log" aria-label="Mensagens" aria-live="polite"></div>
+<div id="error" role="status"></div>
+<form><label for="message">Sua dúvida</label><div class="composer"><textarea id="message" required maxlength="1000" rows="2" placeholder="Ex.: consigo entrar, mas a aula não aparece"></textarea><button type="submit">Enviar</button></div></form>
+<footer>Base demonstrativa. Evite enviar senhas, documentos ou dados pessoais.</footer>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "AVA-01",
+    "titulo": "Aula ao vivo sem acesso",
+    "termos": [
+      "ao vivo",
+      "cinco minutos",
+      "começa",
+      "amanhã",
+      "hoje",
+      "link",
+      "aula sumiu",
+      "aula de hoje"
+    ],
+    "orientacao": "Confirme se a aula é ao vivo. Oriente a verificar avisos recentes da turma sobre link ou horário. Se estiver perto do início e o problema continuar, use o canal institucional de suporte já conhecido pelo aluno. O aluno pode informar a disciplina, o horário e a mensagem de erro sem compartilhar credenciais."
+  },
+  {
+    "id": "AVA-02",
+    "titulo": "Gravação indisponível",
+    "termos": [
+      "gravação",
+      "gravada",
+      "replay",
+      "publicada"
+    ],
+    "orientacao": "Confira os avisos da turma sobre a disponibilização da gravação. Se houver indicação de que já está disponível e ela continuar ausente, informe ao canal institucional a disciplina e a data da aula. Não prometa prazo de publicação."
+  },
+  {
+    "id": "AVA-03",
+    "titulo": "Dificuldade para entrar na conta",
+    "termos": [
+      "login",
+      "entrar",
+      "senha",
+      "conta",
+      "acessar plataforma"
+    ],
+    "orientacao": "Ao tentar entrar na conta, confira se está usando o endereço institucional conhecido. Se esqueceu a senha, use a recuperação oferecida na própria tela de login, se disponível. Para bloqueio ou falha persistente, procure o suporte institucional. Nunca compartilhe códigos ou senhas."
+  },
+  {
+    "id": "AVA-04",
+    "titulo": "Vídeo não carrega",
+    "termos": [
+      "vídeo",
+      "carrega",
+      "tela preta",
+      "reprodução",
+      "travou"
+    ],
+    "orientacao": "Recarregue a página e verifique a conexão. Se o vídeo continuar sem carregar, tente outro navegador atualizado. Ao acionar o suporte, informe navegador, horário e mensagem de erro, sem incluir dados pessoais."
+  }
+]
